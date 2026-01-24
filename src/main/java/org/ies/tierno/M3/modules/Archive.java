@@ -14,7 +14,17 @@ public abstract class Archive {
 
     public abstract void open();
 
+    protected void move(String newPath) {
+        if (path.equals(newPath)) {
+            System.out.println("\nNo hay cambios\n");
+        } else {
+            path = newPath;
+            System.out.println("\nSe ha movido el fichero a " + newPath + "\n");
+        }
+    }
+
     protected void archiveInfo() {
+        System.out.println();
         if (size >= 1024) {
             double sizer = (double)size / 1024;
             if (sizer >= 1024.0) {
@@ -35,5 +45,7 @@ public abstract class Archive {
         }
         System.out.println("Dirección: " + path);
     }
+
+
 
 }
