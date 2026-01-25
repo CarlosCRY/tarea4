@@ -1,4 +1,4 @@
-package org.ies.tierno.M3.modules;
+package org.ies.tierno.M3.models;
 
 import lombok.Data;
 

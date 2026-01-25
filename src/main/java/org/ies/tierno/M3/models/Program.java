@@ -1,10 +1,10 @@
-package org.ies.tierno.M3.modules;
+package org.ies.tierno.M3.models;
 
+import lombok.AllArgsConstructor;
 import lombok.Data;
-import lombok.EqualsAndHashCode;
 
 @Data
-@EqualsAndHashCode
+@AllArgsConstructor
 public class Program <T extends Archive> {
     private String name;
     private T[] archives;
